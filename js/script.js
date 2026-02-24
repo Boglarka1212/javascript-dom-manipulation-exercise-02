@@ -4,7 +4,7 @@
 const nightColorBtn = document.getElementById("nightColorBtn");
 const lightColorBtn = document.getElementById("lightColorBtn");
 const blueColorBtn = document.getElementById("blueColorBtn");
-
+const greenColorBtn = document.getElementById("greenColorBtn");
 
 
 nightColorBtn.addEventListener("click", () => {
@@ -17,4 +17,8 @@ lightColorBtn.addEventListener("click", () => {
 
 blueColorBtn.addEventListener("click", () =>{
     document.body.style.backgroundColor = "blue";
+})
+
+greenColorBtn.addEventListener("click", () =>{
+    document.body.style.backgroundColor = "green";
 })
